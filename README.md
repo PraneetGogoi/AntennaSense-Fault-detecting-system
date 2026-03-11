@@ -3,6 +3,11 @@
 A full-stack AI-powered antenna fault detection system combining RF parameter analysis, multi-model machine learning, and real-time visual inspection via Claude Vision API.
 
 ---
+<img width="1710" height="987" alt="Screenshot 2026-03-11 at 11 41 35 PM" src="https://github.com/user-attachments/assets/598f02a7-4c32-4285-8bbb-1ff91807c9cd" />
+
+
+<img width="1710" height="986" alt="Screenshot 2026-03-11 at 11 42 08 PM" src="https://github.com/user-attachments/assets/749b18d1-a870-40a7-8767-f41ede4542d4" />
+
 
 ## 📁 Project Structure
 
